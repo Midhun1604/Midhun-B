@@ -1,0 +1,7 @@
+{
+  "name": "MotoSync: Group Ride Tracker",
+  "description": "A real-time coordination tool for motorcycle and bike groups to track locations, speeds, and meeting points.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
